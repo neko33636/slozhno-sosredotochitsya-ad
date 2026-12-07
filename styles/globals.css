@@ -6,6 +6,10 @@
   box-sizing: border-box;
 }
 
+html {
+  background-color: var(--page-background-color, #000028);
+}
+
 body {
   min-inline-size: 375px;
   max-inline-size: 1440px;
@@ -39,4 +43,9 @@ a {
   font-family: inherit;
   font-size: inherit;
   line-height: inherit;
+}
+
+img {
+  display: block;
+  max-inline-size: 100%;
 }
